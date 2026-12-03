@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redirecting | Afsal</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0b121a;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* particle canvas */
+    #particles-canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .card {
+      position: relative;
+      z-index: 2;
+      background: rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(32px) saturate(1.4);
+      -webkit-backdrop-filter: blur(32px) saturate(1.4);
+      border-radius: 56px;
+      box-shadow: 
+        0 40px 80px -20px rgba(0, 0, 0, 0.8),
+        inset 0 1px 1px rgba(255, 255, 255, 0.06);
+      padding: 3.2rem 2.8rem 2.8rem;
+      max-width: 540px;
+      width: 100%;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      transition: all 0.3s ease;
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      inset: -1px;
+      border-radius: 56px;
+      padding: 1px;
+      background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, transparent 50%, rgba(255,255,255,0.05) 100%);
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+
+    .icon-ring {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 1.8rem;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* glowing ring spinner */
+    .ring-spinner {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 2px solid transparent;
+      border-top: 2px solid #4a9eff;
+      border-right: 2px solid #4a9eff;
+      animation: spin 1.2s cubic-bezier(0.65, 0.0, 0.35, 1.0) infinite;
+      box-shadow: 0 0 30px rgba(74, 158, 255, 0.15);
+    }
+
+    .ring-spinner::after {
+      content: '';
+      position: absolute;
+      inset: 6px;
+      border-radius: 50%;
+      border: 2px solid transparent;
+      border-bottom: 2px solid #a0cfff;
+      border-left: 2px solid #a0cfff;
+      animation: spin 2.4s cubic-bezier(0.45, 0.0, 0.55, 1.0) infinite reverse;
+      opacity: 0.6;
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .icon-ring svg {
+      width: 44px;
+      height: 44px;
+      color: #eef6ff;
+      stroke: #eef6ff;
+      fill: none;
+      z-index: 2;
+      filter: drop-shadow(0 0 12px rgba(74, 158, 255, 0.3));
+      animation: pulse-glow 2.8s ease-in-out infinite;
+    }
+
+    @keyframes pulse-glow {
+      0%, 100% { opacity: 0.9; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.04); }
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      margin-bottom: 0.3rem;
+      text-shadow: 0 2px 20px rgba(0, 20, 40, 0.3);
+    }
+
+    .subhead {
+      font-size: 1rem;
+      font-weight: 400;
+      color: rgba(255, 255, 255, 0.5);
+      margin-bottom: 2rem;
+      letter-spacing: 0.2px;
+    }
+
+    .destination {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255, 255, 255, 0.04);
+      padding: 0.4rem 1.4rem 0.4rem 1.2rem;
+      border-radius: 60px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: #8bbfff;
+      border: 1px solid rgba(74, 158, 255, 0.15);
+      backdrop-filter: blur(8px);
+      margin-bottom: 2.4rem;
+      word-break: break-all;
+      max-width: 100%;
+      transition: all 0.2s;
+    }
+
+    .destination .arrow {
+      color: rgba(255, 255, 255, 0.2);
+      font-weight: 300;
+      margin-right: 0.1rem;
+    }
+
+    .destination .url {
+      background: linear-gradient(90deg, #7bb3ff, #b5d4ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      font-weight: 600;
+    }
+
+    /* circular progress */
+    .circular-progress {
+      position: relative;
+      width: 120px;
+      height: 120px;
+      margin: 0.2rem auto 0.6rem;
+    }
+
+    .circular-progress svg {
+      transform: rotate(-90deg);
+      width: 120px;
+      height: 120px;
+    }
+
+    .circular-progress .bg-circle {
+      fill: none;
+      stroke: rgba(255, 255, 255, 0.04);
+      stroke-width: 3;
+    }
+
+    .circular-progress .progress-circle {
+      fill: none;
+      stroke: url(#grad);
+      stroke-width: 3.5;
+      stroke-linecap: round;
+      stroke-dasharray: 339.292;
+      stroke-dashoffset: 339.292;
+      transition: stroke-dashoffset 0.15s ease-out;
+      filter: drop-shadow(0 0 12px rgba(74, 158, 255, 0.2));
+    }
+
+    .circular-progress .center-label {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: 500;
+    }
+
+    .center-label .percent {
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #fff 60%, #8bbfff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      line-height: 1;
+    }
+
+    .center-label .label {
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: rgba(255, 255, 255, 0.25);
+      margin-top: 0.2rem;
+      -webkit-text-fill-color: rgba(255, 255, 255, 0.25);
+    }
+
+    .status-message {
+      margin-top: 1.8rem;
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.2);
+      letter-spacing: 0.3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.03);
+      padding-top: 1.8rem;
+    }
+
+    .status-message .dot {
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #4a9eff;
+      animation: dot-pulse 1.6s ease-in-out infinite;
+    }
+
+    @keyframes dot-pulse {
+      0%, 100% { opacity: 0.2; transform: scale(0.8); }
+      50% { opacity: 1; transform: scale(1.2); }
+    }
+
+    .status-message .dot:nth-child(2) { animation-delay: 0.3s; }
+    .status-message .dot:nth-child(3) { animation-delay: 0.6s; }
+
+    @media (max-width: 480px) {
+      .card {
+        padding: 2.2rem 1.2rem 2rem;
+        border-radius: 36px;
+      }
+      h1 { font-size: 1.6rem; }
+      .circular-progress { width: 96px; height: 96px; }
+      .circular-progress svg { width: 96px; height: 96px; }
+      .center-label .percent { font-size: 1.6rem; }
+      .destination { font-size: 0.8rem; padding: 0.3rem 1rem; }
+      .icon-ring { width: 72px; height: 72px; }
+      .icon-ring svg { width: 34px; height: 34px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- particle canvas -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- gradient definition for progress circle -->
+  <svg style="position:absolute;width:0;height:0;">
+    <defs>
+      <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#4a9eff" />
+        <stop offset="50%" stop-color="#8bbfff" />
+        <stop offset="100%" stop-color="#c0dfff" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <div class="card" role="main" aria-label="Redirecting page">
+    
+    <!-- icon with double ring -->
+    <div class="icon-ring" aria-hidden="true">
+      <div class="ring-spinner"></div>
+      <svg viewBox="0 0 24 24" stroke-width="1.6" stroke="currentColor">
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" stroke="currentColor" fill="none"/>
+        <path d="M12 6v6l4 2" stroke="currentColor" fill="none"/>
+        <path d="M16.5 8.5L21 12l-4.5 3.5" stroke="currentColor" fill="none"/>
+        <path d="M3 12h4" stroke="currentColor" fill="none"/>
+      </svg>
+    </div>
+
+    <h1>Redirecting</h1>
+    <p class="subhead">Securely transferring you to your destination</p>
+
+    <!-- destination -->
+    <div class="destination">
+      <span class="arrow">⟶</span>
+      <span class="url">afsal.ct.ws</span>
+    </div>
+
+    <!-- circular progress -->
+    <div class="circular-progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Redirect progress">
+      <svg viewBox="0 0 120 120">
+        <circle class="bg-circle" cx="60" cy="60" r="54" />
+        <circle class="progress-circle" id="progressCircle" cx="60" cy="60" r="54" />
+      </svg>
+      <div class="center-label">
+        <span class="percent" id="percentDisplay">0%</span>
+        <span class="label">Complete</span>
+      </div>
+    </div>
+
+    <!-- status dots -->
+    <div class="status-message">
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span style="margin-left:0.2rem; opacity:0.6;">establishing secure tunnel</span>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      'use strict';
+
+      // ---------- CONFIG ----------
+      const TARGET_URL = 'https://afsal.ct.ws';
+      const ANIMATION_DURATION = 1800;   // ms for progress to reach 100%
+      const REDIRECT_DELAY = 2000;       // ms before redirect (allows 100% to be seen)
+
+      // DOM refs
+      const progressCircle = document.getElementById('progressCircle');
+      const percentDisplay = document.getElementById('percentDisplay');
+      const progressBar = document.querySelector('.circular-progress');
+      const circumference = 2 * Math.PI * 54; // r=54 → 339.292
+
+      let startTime = performance.now();
+      let animationComplete = false;
+      let redirectTriggered = false;
+
+      // ---------- PARTICLES ----------
+      const canvas = document.getElementById('particles-canvas');
+      const ctx = canvas.getContext('2d');
+      let width, height;
+      let particles = [];
+      const PARTICLE_COUNT = 65;
+      const MAX_SPEED = 0.25;
+      const CONNECTION_DIST = 150;
+      const MOUSE_RADIUS = 180;
+
+      function resizeCanvas() {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+      }
+      window.addEventListener('resize', resizeCanvas);
+      resizeCanvas();
+
+      class Particle {
+        constructor() {
+          this.x = Math.random() * width;
+          this.y = Math.random() * height;
+          this.vx = (Math.random() - 0.5) * MAX_SPEED * 1.2;
+          this.vy = (Math.random() - 0.5) * MAX_SPEED * 1.2;
+          this.radius = 1.6 + Math.random() * 1.8;
+          this.opacity = 0.2 + Math.random() * 0.3;
+        }
+
+        update() {
+          this.x += this.vx;
+          this.y += this.vy;
+
+          if (this.x < 0) this.x = width;
+          if (this.x > width) this.x = 0;
+          if (this.y < 0) this.y = height;
+          if (this.y > height) this.y = 0;
+
+          if (mouseX !== null && mouseY !== null) {
+            const dx = this.x - mouseX;
+            const dy = this.y - mouseY;
+            const dist = Math.sqrt(dx*dx + dy*dy);
+            if (dist < MOUSE_RADIUS) {
+              const force = (MOUSE_RADIUS - dist) / MOUSE_RADIUS;
+              this.x += dx * force * 0.012;
+              this.y += dy * force * 0.012;
+            }
+          }
+        }
+
+        draw() {
+          ctx.beginPath();
+          ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(180, 215, 255, ${this.opacity})`;
+          ctx.fill();
+        }
+      }
+
+      let mouseX = null, mouseY = null;
+      window.addEventListener('mousemove', (e) => {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+      });
+      window.addEventListener('mouseleave', () => {
+        mouseX = null;
+        mouseY = null;
+      });
+
+      function initParticles() {
+        particles = [];
+        for (let i = 0; i < PARTICLE_COUNT; i++) {
+          particles.push(new Particle());
+        }
+      }
+      initParticles();
+
+      function drawConnections() {
+        for (let i = 0; i < particles.length; i++) {
+          for (let j = i + 1; j < particles.length; j++) {
+            const dx = particles[i].x - particles[j].x;
+            const dy = particles[i].y - particles[j].y;
+            const dist = Math.sqrt(dx*dx + dy*dy);
+            if (dist < CONNECTION_DIST) {
+              const alpha = 0.08 * (1 - dist / CONNECTION_DIST);
+              ctx.beginPath();
+              ctx.moveTo(particles[i].x, particles[i].y);
+              ctx.lineTo(particles[j].x, particles[j].y);
+              ctx.strokeStyle = `rgba(120, 180, 255, ${alpha})`;
+              ctx.lineWidth = 0.7;
+              ctx.stroke();
+            }
+          }
+        }
+      }
+
+      function animateParticles() {
+        // Only animate if not yet redirected
+        if (redirectTriggered) return;
+        
+        ctx.clearRect(0, 0, width, height);
+        for (const p of particles) {
+          p.update();
+          p.draw();
+        }
+        drawConnections();
+        requestAnimationFrame(animateParticles);
+      }
+      animateParticles();
+
+      window.addEventListener('resize', () => {
+        resizeCanvas();
+        initParticles();
+      });
+
+      // ---------- PROGRESS ANIMATION ----------
+      function updateProgress() {
+        if (redirectTriggered) return;
+
+        const now = performance.now();
+        const elapsed = now - startTime;
+        let progress = Math.min(elapsed / ANIMATION_DURATION, 1);
+
+        // ease-out cubic: f(t) = 1 - (1-t)^3
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const percent = Math.round(eased * 100);
+
+        const offset = circumference - (eased * circumference);
+        progressCircle.style.strokeDashoffset = offset;
+        percentDisplay.textContent = percent + '%';
+
+        if (progressBar) {
+          progressBar.setAttribute('aria-valuenow', percent);
+        }
+
+        if (progress < 1) {
+          requestAnimationFrame(updateProgress);
+        } else {
+          // Ensure 100% exactly
+          progressCircle.style.strokeDashoffset = 0;
+          percentDisplay.textContent = '100%';
+          if (progressBar) {
+            progressBar.setAttribute('aria-valuenow', 100);
+          }
+          animationComplete = true;
+
+          // Trigger redirect after a short pause to show 100%
+          if (!redirectTriggered) {
+            redirectTriggered = true;
+            setTimeout(() => {
+              window.location.href = TARGET_URL;
+            }, REDIRECT_DELAY - ANIMATION_DURATION + 200);
+          }
+        }
+      }
+
+      // start animation
+      requestAnimationFrame(updateProgress);
+
+      // Safety fallback - ensures redirect even if something goes wrong
+      const fallbackTimer = setTimeout(() => {
+        if (!redirectTriggered) {
+          redirectTriggered = true;
+          window.location.href = TARGET_URL;
+        }
+      }, ANIMATION_DURATION + REDIRECT_DELAY + 3000);
+
+      window.addEventListener('beforeunload', () => {
+        clearTimeout(fallbackTimer);
+      });
+
+      // Also trigger redirect if user clicks anywhere (for instant exit)
+      // but only after animation is complete or after a minimum time
+      let minTimePassed = false;
+      setTimeout(() => { minTimePassed = true; }, 1200);
+
+      document.addEventListener('click', () => {
+        if (minTimePassed && !redirectTriggered) {
+          redirectTriggered = true;
+          window.location.href = TARGET_URL;
+        }
+      });
+
+    })();
+  </script>
+</body>
+</html>

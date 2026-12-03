@@ -1,0 +1,1400 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afsal Ahamed - Software Engineer & Full Stack Developer | Kumbakonam, Tamil Nadu</title>
+    <meta name="description"
+    content="Afsal Ahamed is a Software Engineer and Full Stack Developer based in Kumbakonam, Tamil Nadu, specializing in scalable web applications, backend systems, APIs, and AI-powered software solutions. Explore the portfolio.">
+
+<meta name="keywords"
+    content="Afsal Ahamed, Afsal Ahamed Software Engineer, Afsal Ahamed Full Stack Developer, Software Engineer, Full Stack Developer, React Developer, Spring Boot Developer, PHP Developer, JavaScript Developer, Python, FastAPI, MySQL, PostgreSQL, MongoDB, AI, LangGraph, LangChain, Portfolio, Tamil Nadu, India, Kumbakonam, Modern Web Development">
+
+<meta name="author" content="Afsal Ahamed">
+<link rel="canonical" href="https://afsal.prifent.in/">
+
+    <!-- Open Graph -->
+<meta property="og:title" content="Afsal Ahamed - Software Engineer & Full Stack Developer Portfolio" />
+<meta property="og:description" content="Explore Afsal Ahamed's professional software engineering portfolio. Based in Kumbakonam, Tamil Nadu." />
+<meta property="og:url" content="https://afsal.prifent.in/" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://afsal.prifent.in/images/afsal-dp3-cr.jpg" />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Afsal Ahamed - Software Engineer & Full Stack Developer Portfolio" />
+<meta name="twitter:description" content="Visit the software engineering portfolio of Afsal Ahamed, based in Kumbakonam." />
+<meta name="twitter:image" content="https://afsal.prifent.in/images/afsal-dp3-cr.jpg" />
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Afsal Ahamed",
+  "jobTitle": "Software Engineer & Full Stack Developer",
+  "url": "https://afsal.prifent.in",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Kumbakonam",
+    "addressRegion": "Tamil Nadu",
+    "addressCountry": "India"
+  },
+  "sameAs": [
+    "https://github.com/afsalmsc"
+  ]
+}
+</script>
+
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+            /* Default dark mode colors */
+            --bg-primary: #0a0a0a;
+            /* bg-gray-950 */
+            --bg-secondary: #171717;
+            /* bg-gray-900 */
+            --bg-tertiary: #262626;
+            /* bg-gray-800 */
+            --text-primary: #f5f5f5;
+            /* text-gray-100 */
+            --text-secondary: #d4d4d4;
+            /* text-gray-300 */
+            --text-tertiary: #a3a3a3;
+            /* text-gray-400 */
+            --border-color: #4b5563;
+            /* border-gray-700 */
+            --card-border-color: #374151;
+            /* border-gray-800 */
+            --icon-color: #a855f7;
+            /* purple-500 */
+            --link-color: #93c5fd;
+            /* blue-300 */
+            --link-hover-color: #bfdbfe;
+            /* blue-200 */
+            --success-bg: rgba(22, 101, 52, 0.3);
+            /* green-900/30 */
+            --success-border: #16a34a;
+            /* green-600 */
+            --success-text: #86efad;
+            /* green-300 */
+            --form-bg: #1f2937;
+            /* bg-gray-800 */
+            --input-bg: #111827;
+            /* bg-gray-900 */
+            --header-bg: rgba(10, 10, 10, 0.9);
+            /* bg-gray-950/90 */
+        }
+
+        /* Light mode colors */
+        body.light-mode {
+            --bg-primary: #ffffff;
+            /* bg-white */
+            --bg-secondary: #f9fafb;
+            /* bg-gray-50 */
+            --bg-tertiary: #f3f4f6;
+            /* bg-gray-100 */
+            --text-primary: #1f2937;
+            /* text-gray-900 */
+            --text-secondary: #374151;
+            /* text-gray-700 */
+            --text-tertiary: #6b7280;
+            /* text-gray-600 */
+            --border-color: #d1d5db;
+            /* border-gray-300 */
+            --card-border-color: #e5e7eb;
+            /* border-gray-200 */
+            --icon-color: #6d28d9;
+            /* violet-700 */
+            --link-color: #2563eb;
+            /* blue-600 */
+            --link-hover-color: #1d4ed8;
+            /* blue-700 */
+            --success-bg: #dcfce7;
+            /* green-100 */
+            --success-border: #86efad;
+            /* green-300 */
+            --success-text: #16a34a;
+            /* green-700 */
+            --form-bg: #ffffff;
+            /* bg-white */
+            --input-bg: #f9fafb;
+            /* bg-gray-50 */
+            --header-bg: rgba(255, 255, 255, 0.9);
+            /* bg-white/90 */
+        }
+
+        /* Applying CSS variables to elements */
+        .bg-theme-primary {
+            background-color: var(--bg-primary);
+        }
+
+        .bg-theme-secondary {
+            background-color: var(--bg-secondary);
+        }
+
+        .bg-theme-tertiary {
+            background-color: var(--bg-tertiary);
+        }
+
+        .text-theme-primary {
+            color: var(--text-primary);
+        }
+
+        .text-theme-secondary {
+            color: var(--text-secondary);
+        }
+
+        .text-theme-tertiary {
+            color: var(--text-tertiary);
+        }
+
+        .border-theme-color {
+            border-color: var(--border-color);
+        }
+
+        .border-theme-card {
+            border-color: var(--card-border-color);
+        }
+
+        .icon-theme-color {
+            color: var(--icon-color);
+        }
+
+        .link-theme-color {
+            color: var(--link-color);
+        }
+
+        .link-theme-hover-color:hover {
+            color: var(--link-hover-color);
+        }
+
+        .success-bg-theme {
+            background-color: var(--success-bg);
+        }
+
+        .success-border-theme {
+            border-color: var(--success-border);
+        }
+
+        .success-text-theme {
+            color: var(--success-text);
+        }
+
+        .form-bg-theme {
+            background-color: var(--form-bg);
+        }
+
+        .input-bg-theme {
+            background-color: var(--input-bg);
+        }
+
+        .header-bg-theme {
+            background-color: var(--header-bg);
+        }
+
+
+        /* Updated gradient for a more professional and vibrant look on dark theme */
+        .gradient-text {
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            background-image: linear-gradient(to right, #8B5CF6, #3B82F6);
+            /* Purple to Blue, vibrant on dark */
+        }
+
+        .gradient-bg {
+            background-image: linear-gradient(to right, #8B5CF6, #3B82F6);
+            /* Purple to Blue */
+        }
+
+        .section-title {
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 50%;
+            height: 4px;
+            bottom: -8px;
+            left: 0;
+            background-image: linear-gradient(to right, #8B5CF6, #3B82F6);
+            /* Purple to Blue */
+            border-radius: 2px;
+        }
+
+        /* Animation classes */
+        .fade-in {
+            animation: fadeIn 0.8s ease-in-out forwards;
+        }
+
+        .slide-up {
+            animation: slideUp 0.8s ease-in-out forwards;
+        }
+
+        .scale-in {
+            animation: scaleIn 0.8s ease-in-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes scaleIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.animate-spin {
+    animation: spin 1s linear infinite;
+}
+
+        /* Timeline styling */
+        .timeline-item:nth-child(odd) .timeline-content {
+            margin-left: auto;
+        }
+
+        @media (max-width: 768px) {
+            .timeline-item:nth-child(odd) .timeline-content {
+                margin-left: 0;
+            }
+        }
+
+        /* Custom scrollbar for a grander look */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg-secondary);
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--icon-color);
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #6b21a8;
+            /* A darker shade of purple */
+        }
+
+        /* Update the existing header styles or add these new ones */
+
+/* Desktop Navigation Links */
+header nav a {
+    position: relative;
+    padding: 8px 0;
+    transition: all 0.3s ease;
+}
+
+header nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(to right, #8B5CF6, #3B82F6);
+    transition: width 0.3s ease;
+}
+
+header nav a:hover {
+    color: var(--text-primary);
+}
+
+header nav a:hover::after {
+    width: 100%;
+}
+
+/* Active Link Style */
+header nav a.active {
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+header nav a.active::after {
+    width: 100%;
+}
+
+/* Mobile Navigation Links */
+#mobile-menu a {
+    position: relative;
+    padding: 10px 16px;
+    transition: all 0.3s ease;
+    border-radius: 6px;
+}
+
+#mobile-menu a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 3px;
+    height: 100%;
+    background: linear-gradient(to bottom, #8B5CF6, #3B82F6);
+    transform: scaleY(0);
+    transform-origin: top;
+    transition: transform 0.3s ease;
+}
+
+#mobile-menu a:hover {
+    background-color: rgba(139, 92, 246, 0.1);
+    color: var(--text-primary);
+    transform: translateX(4px);
+}
+
+#mobile-menu a:hover::before {
+    transform: scaleY(1);
+}
+
+#mobile-menu a.active {
+    background-color: rgba(139, 92, 246, 0.1);
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+#mobile-menu a.active::before {
+    transform: scaleY(1);
+}
+    </style>
+</head>
+
+<body class="bg-theme-primary text-theme-primary min-h-screen">
+    <!-- Header -->
+    <header class="fixed w-full header-bg-theme backdrop-blur-sm z-50 border-b border-theme-card shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="#home" class="text-2xl font-bold gradient-text fade-in">
+                    Afsal
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home"
+                        class="text-theme-secondary hover:text-theme-primary transition-colors duration-300 fade-in"
+                        style="animation-delay: 0.1s">Home</a>
+                    <a href="#about"
+                        class="text-theme-secondary hover:text-theme-primary transition-colors duration-300 fade-in"
+                        style="animation-delay: 0.2s">About</a>
+                    <a href="#experience"
+                        class="text-theme-secondary hover:text-theme-primary transition-colors duration-300 fade-in"
+                        style="animation-delay: 0.3s">Experience</a>
+                    <a href="#projects"
+                        class="text-theme-secondary hover:text-theme-primary transition-colors duration-300 fade-in"
+                        style="animation-delay: 0.4s">Projects</a>
+                    <a href="#skills"
+                        class="text-theme-secondary hover:text-theme-primary transition-colors duration-300 fade-in"
+                        style="animation-delay: 0.5s">Skills</a>
+                    <a href="#education"
+                        class="text-theme-secondary hover:text-theme-primary transition-colors duration-300 fade-in"
+                        style="animation-delay: 0.55s">Education</a>
+                    <a href="#contact"
+                        class="text-theme-secondary hover:text-theme-primary transition-colors duration-300 fade-in"
+                        style="animation-delay: 0.6s">Contact</a>
+                </nav>
+
+                <!-- Theme Toggle Button -->
+                <button id="theme-toggle"
+                    class="p-2 rounded-full bg-theme-tertiary text-theme-secondary hover:bg-gray-700 hover:text-theme-primary transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-purple-500">
+                    <i class="fas fa-sun text-xl" id="theme-icon"></i>
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden text-theme-secondary focus:outline-none fade-in"
+                    style="animation-delay: 0.3s">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="md:hidden hidden pb-4">
+                <div class="flex flex-col space-y-3 mt-4">
+                    <a href="#home"
+                        class="text-theme-secondary hover:text-theme-primary px-3 py-2 rounded-md transition-colors duration-300 mobile-nav-link">Home</a>
+                    <a href="#about"
+                        class="text-theme-secondary hover:text-theme-primary px-3 py-2 rounded-md transition-colors duration-300 mobile-nav-link">About</a>
+                    <a href="#experience"
+                        class="text-theme-secondary hover:text-theme-primary px-3 py-2 rounded-md transition-colors duration-300 mobile-nav-link">Experience</a>
+                    <a href="#projects"
+                        class="text-theme-secondary hover:text-theme-primary px-3 py-2 rounded-md transition-colors duration-300 mobile-nav-link">Projects</a>
+                    <a href="#skills"
+                        class="text-theme-secondary hover:text-theme-primary px-3 py-2 rounded-md transition-colors duration-300 mobile-nav-link">Skills</a>
+                    <a href="#education"
+                        class="text-theme-secondary hover:text-theme-primary px-3 py-2 rounded-md transition-colors duration-300 mobile-nav-link">Education</a>
+                    <a href="#contact"
+                        class="text-theme-secondary hover:text-theme-primary px-3 py-2 rounded-md transition-colors duration-300 mobile-nav-link">Contact</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-16 bg-theme-secondary slide-up" style="background-image: url(./images/afsal-l.png); background-size: cover; background-position: top-right;">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="md:hidden w-56 h-56 rounded-full overflow-hidden border-4 border-purple-500 shadow-lg mb-8 mx-auto">
+                <img src="./images/afsal-dp3-cr.jpg" alt="Afsal Ahamed" class="w-full h-full object-cover">
+            </div>
+                <div class="md:w-1/2 mb-12 md:mb-0 text-center md:text-left">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-4">
+                        Hi, I'm <span class="gradient-text">Afsal Ahamed</span>
+                    </h1>
+                    <h2 class="text-2xl md:text-3xl font-semibold mb-6 text-theme-secondary">
+                        Software Engineer & Full Stack Developer
+                    </h2>
+                    <p class="text-lg text-theme-tertiary mb-8 max-w-lg mx-auto md:mx-0">
+                        Software Engineer and Full Stack Developer with hands-on experience building and deploying real-world web applications. I work across frontend, backend, databases, APIs, and modern AI-powered software systems, with a focus on clean architecture, maintainability, and practical problem solving.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 mb-8 justify-center md:justify-start">
+                        <a href="#contact"
+                            class="gradient-bg text-white px-6 py-3 rounded-lg font-medium hover:shadow-lg hover:shadow-purple-500/30 transition-all duration-300 transform hover:-translate-y-1 text-center">
+                            Contact Me
+                        </a>
+                        <a href="#projects"
+                            class="border border-theme-color text-theme-primary px-6 py-3 rounded-lg font-medium hover:bg-theme-tertiary transition-colors duration-300 transform hover:-translate-y-1 text-center">
+                            View Work
+                        </a>
+                        <a href="./files/Afsal Ahamed - Resume.pdf" download
+                            class="border border-theme-color text-theme-primary px-6 py-3 rounded-lg font-medium hover:bg-theme-tertiary transition-colors duration-300 transform hover:-translate-y-1">
+                            Download Resume
+                        </a>
+                    </div>
+
+                    <div class="flex space-x-4 justify-center md:justify-start">
+                        <a href="https://github.com/afsalmsc" aria-label="GitHub Profile"
+                            class="text-theme-tertiary hover:text-theme-primary transition-colors duration-300">
+                            <i class="fab fa-github text-2xl"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/afsalmsc" aria-label="LinkedIn Profile"
+                            class="text-theme-tertiary hover:text-theme-primary transition-colors duration-300">
+                            <i class="fa-brands fa-linkedin text-2xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-theme-secondary">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center section-title slide-up">
+                    About <span class="gradient-text">Me</span>
+                </h2>
+
+                <div class="flex flex-col md:flex-row gap-12">
+                    <div class="md:w-1/2 slide-up" style="animation-delay: 0.2s">
+                        <h3 class="text-2xl font-semibold mb-4 text-theme-primary">Who am I?</h3>
+                        <p class="text-theme-tertiary mb-6">
+                            I'm Afsal Ahamed, a Software Engineer and Full Stack Developer with hands-on experience developing real-world web applications across frontend, backend, databases, APIs, and deployment workflows. My experience includes working with technologies such as React, JavaScript, PHP, Java, Spring Boot, Python, and modern backend technologies.
+                        </p>
+                        <p class="text-theme-tertiary mb-6">
+                            I enjoy solving practical software problems, designing maintainable applications, and learning modern technologies. My current interests include full-stack engineering, backend/API development, AI-powered applications, and intelligent software systems.
+                        </p>
+                        <div class="grid grid-cols-1 gap-x-8 gap-y-6 mb-6">
+                            <!-- Increased gap-x to 8 for better spacing -->
+                            <div class="flex items-center">
+                                <div class="mr-3 icon-theme-color">
+                                    <i class="fas fa-language"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-theme-primary">Languages</h4>
+                                    <p class="text-theme-tertiary text-sm">English, Tamil</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="mr-3 icon-theme-color">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-theme-primary">Location</h4>
+                                    <p class="text-theme-tertiary text-sm">Kumbakonam, Tamil Nadu</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="mr-3 icon-theme-color">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-theme-primary">Email</h4>
+                                    <p class="text-theme-tertiary text-sm">afsalmsc@gmail.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="md:w-1/2 slide-up" style="animation-delay: 0.4s">
+                        <h3 class="text-2xl font-semibold mb-6 text-theme-primary">My Expertise Areas</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center bg-theme-tertiary p-4 rounded-xl shadow-md border border-theme-color hover:border-purple-500 transition-colors duration-300">
+                                <i class="fas fa-code icon-theme-color text-2xl mr-4"></i>
+                                <div>
+                                    <h4 class="font-medium text-theme-primary">Full Stack Development</h4>
+                                    <p class="text-theme-tertiary text-sm">Building responsive applications across frontend, backend, APIs, and databases.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center bg-theme-tertiary p-4 rounded-xl shadow-md border border-theme-color hover:border-purple-500 transition-colors duration-300">
+                                <i class="fas fa-server icon-theme-color text-2xl mr-4"></i>
+                                <div>
+                                    <h4 class="font-medium text-theme-primary">Backend & API Engineering</h4>
+                                    <p class="text-theme-tertiary text-sm">Developing server-side systems, business logic, REST APIs, and integrations.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center bg-theme-tertiary p-4 rounded-xl shadow-md border border-theme-color hover:border-purple-500 transition-colors duration-300">
+                                <i class="fas fa-database icon-theme-color text-2xl mr-4"></i>
+                                <div>
+                                    <h4 class="font-medium text-theme-primary">Database & System Design</h4>
+                                    <p class="text-theme-tertiary text-sm">Designing database-driven applications with attention to data integrity and maintainability.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center bg-theme-tertiary p-4 rounded-xl shadow-md border border-theme-color hover:border-purple-500 transition-colors duration-300">
+                                <i class="fas fa-brain icon-theme-color text-2xl mr-4"></i>
+                                <div>
+                                    <h4 class="font-medium text-theme-primary">AI & Intelligent Systems</h4>
+                                    <p class="text-theme-tertiary text-sm">Building AI-powered applications and experimenting with LLMs, agent-based systems, and intelligent automation.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 bg-theme-primary">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center section-title slide-up">
+                    My <span class="gradient-text">Experience</span>
+                </h2>
+
+                <div class="mb-16">
+                    <h3 class="text-2xl font-semibold mb-8 text-center text-theme-primary slide-up">Work Experience</h3>
+                    <div
+                        class="space-y-8 relative before:absolute before:left-8 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-purple-500 before:to-blue-500 md:before:left-1/2 md:before:-ml-1">
+                        <div class="relative pl-12 md:pl-0 md:flex md:justify-start timeline-item slide-up"
+                            style="animation-delay: 0.2s">
+                            <div class="md:w-5/12">
+                                <div
+                                    class="absolute left-0 top-0 h-4 w-4 rounded-full gradient-bg md:left-1/2 md:-ml-2 shadow-md">
+                                </div>
+                                <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card">
+                                    <div class="flex justify-between items-start mb-2">
+                                        <h4 class="font-bold text-lg text-theme-primary">Technical Lead & NFull Stack Developer</h4>
+                                        <span class="text-sm gradient-text font-medium">
+                                            JUN 2025 - AUG 2026
+                                        </span>
+                                    </div>
+                                    <h5 class="text-theme-tertiary mb-3">Qvesys Info-Tech, Kumbakonam | qvesys.in</h5>
+                                    <ul class="list-disc list-inside text-theme-tertiary mb-4 space-y-1">
+                                        <li>Developed and maintained full-stack web applications based on client and business requirements.</li>
+                                        <li>Built frontend interfaces and backend functionality using PHP, Java/Spring Boot, JavaScript, and database technologies.</li>
+                                        <li>Designed and integrated REST APIs and database-driven workflows.</li>
+                                        <li>Worked on debugging, deployment, application maintenance, and performance improvements.</li>
+                                        <li>Contributed to SEO and web application optimization.</li>
+                                        <li>Took responsibility for development tasks across selected real-world projects.</li>
+                                    </ul>
+                                    <div class="flex flex-wrap gap-2">
+                                        <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">PHP</span>
+                                        <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">Spring Boot</span>
+                                        <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">JavaScript</span>
+                                        <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">SEO</span>
+                                        <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">MySQL</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="relative pl-12 md:pl-0 md:flex md:justify-end timeline-item slide-up"
+                            style="animation-delay: 0.4s">
+                            <div class="md:w-5/12">
+                                <div
+                                    class="absolute left-0 top-0 h-4 w-4 rounded-full gradient-bg md:left-1/2 md:-ml-2 shadow-md">
+                                </div>
+                                <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card">
+                                    <div class="flex justify-between items-start mb-2">
+                                        <h4 class="font-bold text-lg text-theme-primary">Full Stack Development Intern</h4>
+                                        <span class="text-sm gradient-text font-medium">
+                                            JUL 2024 - MAY 2025
+                                        </span>
+                                    </div>
+                                    <h5 class="text-theme-tertiary mb-3">Qvesys Info-Tech, Kumbakonam | qvesys.in</h5>
+                                    <p class="text-theme-tertiary mb-4">Gained hands-on experience by creating full-stack applications utilizing PHP, Spring Boot, and JavaScript. Collaborated closely with senior developers on real-time projects, contributing to both front-end development and backend API integrations.</p>
+                                    <div class="flex flex-wrap gap-2">
+                                        <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">PHP</span>
+                                        <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">Spring Boot</span>
+                                        <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">JavaScript</span>
+                                        <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">HTML/CSS</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-theme-secondary">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center section-title slide-up">
+                    My <span class="gradient-text">Projects</span>
+                </h2>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-theme-tertiary rounded-xl overflow-hidden shadow-lg border border-theme-color hover:border-purple-500 transition-all duration-300 transform hover:-translate-y-1 slide-up"
+                        style="animation-delay: 0.2s">
+                        <div class="h-48 flex items-center justify-center bg-gray-700 overflow-hidden">
+                            <!-- Placeholder image for Student Registration and Transaction Tracking -->
+                            <img src="https://placehold.co/600x300/3b82f6/e0f2fe?text=Student+Reg+%26+Trans+Tracker"
+                                alt="Student Registration and Transaction Tracking System"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-purple-300">Student Registration and Transaction
+                                Tracking</h3>
+                            <p class="text-theme-tertiary mb-4">A real-time internship project at Qvesys Info-Tech, this
+                                system manages student registrations and tracks financial transactions efficiently.
+                                Developed a robust backend for data management and a user-friendly frontend for seamless
+                                interaction.</p>
+
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">PHP</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">MySQL</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">JavaScript</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">Frontend</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">Backend</span>
+                            </div>
+
+                            <div class="flex space-x-4">
+                                <a href="https://qvesys.in" target="_blank" rel="noopener noreferrer"
+                                    class="flex items-center link-theme-color hover:link-theme-hover-color transition-colors font-medium">
+                                    <i class="fas fa-external-link-alt mr-2"></i> Company Site
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-theme-tertiary rounded-xl overflow-hidden shadow-lg border border-theme-color hover:border-purple-500 transition-all duration-300 transform hover:-translate-y-1 slide-up"
+                        style="animation-delay: 0.4s">
+                        <div class="h-48 flex items-center justify-center bg-gray-700 overflow-hidden">
+                            <!-- Placeholder image for Automated Certificate Generator System -->
+                            <img src="https://placehold.co/600x300/00796b/e0f7fa?text=Certificate+Generator"
+                                alt="Automated Certificate Generator System" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-purple-300">Automated Certificate Generator System
+                            </h3>
+                            <p class="text-theme-tertiary mb-4">A personal project developed in two different technology
+                                stacks to demonstrate versatility. This system automates the creation and distribution of
+                                digital certificates, showcasing both Spring Boot and PHP for backend, and React for
+                                frontend.</p>
+
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">Spring
+                                    Boot</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">PHP</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">React</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">Full Stack</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-theme-tertiary rounded-xl overflow-hidden shadow-lg border border-theme-color hover:border-purple-500 transition-all duration-300 transform hover:-translate-y-1 slide-up"
+                        style="animation-delay: 0.6s">
+                        <div class="h-48 flex items-center justify-center bg-gray-700 overflow-hidden">
+                            <!-- Placeholder image for Teacher Resource Management System -->
+                            <img src="https://placehold.co/600x300/e65100/fff3e0?text=Teacher+Resource+Mgt"
+                                alt="Teacher Resource Management System" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-purple-300">Teacher Resource Management System</h3>
+                            <p class="text-theme-tertiary mb-4">A personal full-stack project designed to help educators
+                                efficiently manage their teaching resources. It features a robust backend for content
+                                storage and retrieval, and an intuitive React frontend for easy access and organization.
+                            </p>
+
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">Spring
+                                    Boot</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">React</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">MongoDB</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">Full Stack</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-theme-tertiary rounded-xl overflow-hidden shadow-lg border border-theme-color hover:border-purple-500 transition-all duration-300 transform hover:-translate-y-1 slide-up"
+                        style="animation-delay: 0.8s">
+                        <div class="h-48 flex items-center justify-center bg-gray-700 overflow-hidden">
+                            <!-- Placeholder image for Financial Tracker -->
+                            <img src="https://placehold.co/600x300/c62828/ffebee?text=Financial+Tracker+App"
+                                alt="Financial Tracker Application" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-purple-300">Financial Tracker</h3>
+                            <p class="text-theme-tertiary mb-4">A real-time internship project at Qvesys Info-Tech, this
+                                application helps users monitor and manage their personal finances. Developed using C#
+                                and .NET for the backend and SQL Server for robust data storage.</p>
+
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">C#</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">.NET</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">SQL
+                                    Server</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">Backend</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-theme-tertiary rounded-xl overflow-hidden shadow-lg border border-theme-color hover:border-purple-500 transition-all duration-300 transform hover:-translate-y-1 slide-up"
+                        style="animation-delay: 1.0s">
+                        <div class="h-48 flex items-center justify-center bg-gray-700 overflow-hidden">
+                            <!-- Placeholder image for Business Inventory and Invoice Management System -->
+                            <img src="https://placehold.co/600x300/2e7d32/e8f5e9?text=Inventory+%26+Invoice+System"
+                                alt="Business Inventory and Invoice Management System" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-purple-300">Business Inventory and Invoice Management
+                                System</h3>
+                            <p class="text-theme-tertiary mb-4">As the lead Full Stack Developer, I spearheaded the
+                                development of this comprehensive system for managing business inventory and automating
+                                invoice generation, ensuring efficient operations and accurate record-keeping.</p>
+
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">PHP</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">JavaScript</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">MySQL</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">Full Stack</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-theme-tertiary rounded-xl overflow-hidden shadow-lg border border-theme-color hover:border-purple-500 transition-all duration-300 transform hover:-translate-y-1 slide-up"
+                        style="animation-delay: 0.2s">
+                        <div class="h-48 flex items-center justify-center bg-gray-700 overflow-hidden">
+                            <!-- Placeholder image for Business Inventory and Invoice Management System -->
+                            <img src="https://placehold.co/600x300/3e5f4d/e8f5e9?text=Software%20Eng%20Automation%20using%20LLM"
+                                alt="Business Inventory and Invoice Management System" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-purple-300">Autonomous Multi-Agent Framework for Intelligent Software Engineering Automation Using Large Language Models</h3>
+                            <p class="text-theme-tertiary mb-4">An advanced academic and practical AI-powered software engineering automation system utilizing multi-agent frameworks, LLM integration, and structured workflows for automated analysis and task execution.</p>
+
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">React.js</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">Python</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">FastAPI</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">PostgreSQL</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">LangGraph</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-2 py-1 rounded-full">Google Gemini API</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-theme-primary">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center section-title slide-up">
+                    My <span class="gradient-text">Skills</span>
+                </h2>
+
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <!-- Frontend Skills -->
+                    <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card hover:border-purple-500 transition-colors duration-300 scale-in"
+                        style="animation-delay: 0.1s">
+                        <div class="flex flex-col items-center">
+                            <i class="fab fa-react text-5xl text-blue-400 mb-3"></i>
+                            <h3 class="font-medium text-theme-primary">React.js</h3>
+                            <span class="text-xs text-theme-tertiary capitalize">Frontend</span>
+                        </div>
+                    </div>
+                    <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card hover:border-purple-500 transition-colors duration-300 scale-in"
+                        style="animation-delay: 0.15s">
+                        <div class="flex flex-col items-center">
+                            <i class="fab fa-js-square text-5xl text-yellow-500 mb-3"></i>
+                            <h3 class="font-medium text-theme-primary">JavaScript</h3>
+                            <span class="text-xs text-theme-tertiary capitalize">Frontend</span>
+                        </div>
+                    </div>
+                    <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card hover:border-purple-500 transition-colors duration-300 scale-in"
+                        style="animation-delay: 0.2s">
+                        <div class="flex flex-col items-center">
+                            <i class="fab fa-html5 text-5xl text-orange-500 mb-3"></i>
+                            <h3 class="font-medium text-theme-primary">HTML5</h3>
+                            <span class="text-xs text-theme-tertiary capitalize">Frontend</span>
+                        </div>
+                    </div>
+                    <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card hover:border-purple-500 transition-colors duration-300 scale-in"
+                        style="animation-delay: 0.25s">
+                        <div class="flex flex-col items-center">
+                            <i class="fab fa-css3-alt text-5xl text-blue-500 mb-3"></i>
+                            <h3 class="font-medium text-theme-primary">CSS3</h3>
+                            <span class="text-xs text-theme-tertiary capitalize">Frontend</span>
+                        </div>
+                    </div>
+                    <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card hover:border-purple-500 transition-colors duration-300 scale-in"
+                        style="animation-delay: 0.3s">
+                        <div class="flex flex-col items-center">
+                            <i class="fa-solid fa-wind text-5xl text-teal-500 mb-3"></i>
+                            <h3 class="font-medium text-theme-primary">Tailwind CSS</h3>
+                            <span class="text-xs text-theme-tertiary capitalize">CSS Framework</span>
+                        </div>
+                    </div>
+
+                    <!-- Backend Skills -->
+                    <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card hover:border-purple-500 transition-colors duration-300 scale-in"
+                        style="animation-delay: 0.35s">
+                        <div class="flex flex-col items-center">
+                            <i class="fab fa-python text-5xl text-blue-700 mb-3"></i>
+                            <h3 class="font-medium text-theme-primary">Python</h3>
+                            <span class="text-xs text-theme-tertiary capitalize">Backend Language</span>
+                        </div>
+                    </div>
+                    <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card hover:border-purple-500 transition-colors duration-300 scale-in"
+                        style="animation-delay: 0.4s">
+                        <div class="flex flex-col items-center">
+                            <i class="fas fa-bolt text-5xl text-teal-600 mb-3"></i>
+                            <h3 class="font-medium text-theme-primary">FastAPI</h3>
+                            <span class="text-xs text-theme-tertiary capitalize">Backend Framework</span>
+                        </div>
+                    </div>
+                    <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card hover:border-purple-500 transition-colors duration-300 scale-in"
+                        style="animation-delay: 0.45s">
+                        <div class="flex flex-col items-center">
+                            <i class="fab fa-java text-5xl text-red-600 mb-3"></i>
+                            <h3 class="font-medium text-theme-primary">Java</h3>
+                            <span class="text-xs text-theme-tertiary capitalize">Backend Language</span>
+                        </div>
+                    </div>
+                    <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card hover:border-purple-500 transition-colors duration-300 scale-in"
+                        style="animation-delay: 0.5s">
+                        <div class="flex flex-col items-center">
+                            <i class="fas fa-leaf text-5xl text-green-600 mb-3"></i>
+                            <h3 class="font-medium text-theme-primary">Spring Boot</h3>
+                            <span class="text-xs text-theme-tertiary capitalize">Backend Framework</span>
+                        </div>
+                    </div>
+                    <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card hover:border-purple-500 transition-colors duration-300 scale-in"
+                        style="animation-delay: 0.55s">
+                        <div class="flex flex-col items-center">
+                            <i class="fab fa-php text-5xl text-indigo-600 mb-3"></i>
+                            <h3 class="font-medium text-theme-primary">PHP</h3>
+                            <span class="text-xs text-theme-tertiary capitalize">Backend Language</span>
+                        </div>
+                    </div>
+                    <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card hover:border-purple-500 transition-colors duration-300 scale-in"
+                        style="animation-delay: 0.6s">
+                        <div class="flex flex-col items-center">
+                            <i class="fas fa-cogs text-5xl text-gray-500 mb-3"></i>
+                            <h3 class="font-medium text-theme-primary">REST APIs</h3>
+                            <span class="text-xs text-theme-tertiary capitalize">Integration</span>
+                        </div>
+                    </div>
+
+                    <!-- Databases -->
+                    <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card hover:border-purple-500 transition-colors duration-300 scale-in"
+                        style="animation-delay: 0.65s">
+                        <div class="flex flex-col items-center">
+                            <i class="fas fa-database text-5xl text-blue-500 mb-3"></i>
+                            <h3 class="font-medium text-theme-primary">PostgreSQL</h3>
+                            <span class="text-xs text-theme-tertiary capitalize">Database</span>
+                        </div>
+                    </div>
+                    <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card hover:border-purple-500 transition-colors duration-300 scale-in"
+                        style="animation-delay: 0.7s">
+                        <div class="flex flex-col items-center">
+                            <i class="fas fa-database text-5xl text-blue-700 mb-3"></i>
+                            <h3 class="font-medium text-theme-primary">MySQL</h3>
+                            <span class="text-xs text-theme-tertiary capitalize">Database</span>
+                        </div>
+                    </div>
+                    <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card hover:border-purple-500 transition-colors duration-300 scale-in"
+                        style="animation-delay: 0.75s">
+                        <div class="flex flex-col items-center">
+                            <i class="fas fa-leaf text-5xl text-green-700 mb-3"></i>
+                            <h3 class="font-medium text-theme-primary">MongoDB</h3>
+                            <span class="text-xs text-theme-tertiary capitalize">NoSQL Database</span>
+                        </div>
+                    </div>
+
+                    <!-- AI / Intelligent Systems -->
+                    <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card hover:border-purple-500 transition-colors duration-300 scale-in"
+                        style="animation-delay: 0.8s">
+                        <div class="flex flex-col items-center">
+                            <i class="fas fa-brain text-5xl text-purple-500 mb-3"></i>
+                            <h3 class="font-medium text-theme-primary">Google Gemini API</h3>
+                            <span class="text-xs text-theme-tertiary capitalize">AI / LLM</span>
+                        </div>
+                    </div>
+                    <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card hover:border-purple-500 transition-colors duration-300 scale-in"
+                        style="animation-delay: 0.85s">
+                        <div class="flex flex-col items-center">
+                            <i class="fas fa-network-wired text-5xl text-indigo-400 mb-3"></i>
+                            <h3 class="font-medium text-theme-primary">LangGraph / LangChain</h3>
+                            <span class="text-xs text-theme-tertiary capitalize">Agent Framework</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools & Development -->
+                    <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card hover:border-purple-500 transition-colors duration-300 scale-in"
+                        style="animation-delay: 0.9s">
+                        <div class="flex flex-col items-center">
+                            <i class="fab fa-git-alt text-5xl text-red-600 mb-3"></i>
+                            <h3 class="font-medium text-theme-primary">Git/GitHub</h3>
+                            <span class="text-xs text-theme-tertiary capitalize">Version Control</span>
+                        </div>
+                    </div>
+                    <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card hover:border-purple-500 transition-colors duration-300 scale-in"
+                        style="animation-delay: 0.95s">
+                        <div class="flex flex-col items-center">
+                            <i class="fas fa-fire-alt text-5xl text-orange-500 mb-3"></i>
+                            <h3 class="font-medium text-theme-primary">Postman</h3>
+                            <span class="text-xs text-theme-tertiary capitalize">API Testing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section id="education" class="py-20 bg-theme-secondary">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center section-title slide-up">
+                    Education & <span class="gradient-text">Certifications</span>
+                </h2>
+
+                <div class="mb-12">
+                    <h3 class="text-2xl font-semibold mb-8 text-center text-theme-primary slide-up">Education</h3>
+                    <div class="grid md:grid-cols-1 gap-6">
+                        <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card slide-up"
+                            style="animation-delay: 0.1s">
+                            <h4 class="font-bold text-lg text-theme-primary mb-1">Master of Science (M.Sc.) in Computer Science</h4>
+                            <h5 class="text-theme-tertiary mb-2">Government Arts College (Autonomous), Kumbakonam</h5>
+                            <span class="text-sm gradient-text font-medium block mb-3">
+                                2025 – 2027
+                            </span>
+                            <p class="text-theme-tertiary">Affiliated to Bharathidasan University, Trichirappalli. Advanced studies in computer science, software engineering architectures, and intelligent systems.</p>
+                        </div>
+                        <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card slide-up"
+                            style="animation-delay: 0.2s">
+                            <h4 class="font-bold text-lg text-theme-primary mb-1">Bachelor of Science (B.Sc.) in Computer Science</h4>
+                            <h5 class="text-theme-tertiary mb-2">Government Arts College (Autonomous), Kumbakonam</h5>
+                            <span class="text-sm gradient-text font-medium block mb-3">
+                                2022 – 2025
+                            </span>
+                            <p class="text-theme-tertiary">Affiliated to Bharathidasan University, Trichirappalli. Focused on core computer science principles, data structures, algorithms, and software development methodologies.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-12">
+                    <h3 class="text-2xl font-semibold mb-8 text-center text-theme-primary slide-up">Certifications</h3>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card slide-up"
+                            style="animation-delay: 0.2s">
+                            <h4 class="font-bold text-lg text-theme-primary mb-1">Oracle Cloud Infrastructure Architecture</h4>
+                            <span class="text-sm gradient-text font-medium block mb-3">
+                                Issued: 11/05/2024 | Credential ID: ymFRWsisJD
+                            </span>
+                        </div>
+
+                        <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card slide-up"
+                            style="animation-delay: 0.4s">
+                            <h4 class="font-bold text-lg text-theme-primary mb-1">Java Assessment by Career Ninja</h4>
+                            <span class="text-sm gradient-text font-medium block mb-3">
+                                Issued: 29/05/2024 | Credential ID: DJAB-B-1-98114-0
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-12">
+                    <h3 class="text-2xl font-semibold mb-8 text-center text-theme-primary slide-up">Volunteer Experience</h3>
+                    <div class="grid md:grid-cols-1 gap-6">
+                        <div class="bg-theme-secondary p-6 rounded-xl shadow-md border border-theme-card slide-up"
+                            style="animation-delay: 0.2s">
+                            <h4 class="font-bold text-lg text-theme-primary mb-1">President (Lead)</h4>
+                            <h5 class="text-theme-tertiary mb-2">Rotaract Club of Cambridge of South India</h5>
+                            <span class="text-sm gradient-text font-medium block mb-3">
+                                2023 – 2025
+                            </span>
+                            <p class="text-theme-tertiary">Responsible for setting goals for the club, inspiring and motivating members, and overseeing public social service initiatives. Developed leadership and organizational skills while contributing to community development.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-theme-secondary">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center section-title slide-up">
+                    Get In <span class="gradient-text">Touch</span>
+                </h2>
+
+                <div class="flex flex-col md:flex-row gap-12">
+                    <div class="md:w-1/2 slide-up" style="animation-delay: 0.2s">
+                        <h3 class="text-2xl font-semibold mb-6 text-theme-primary">Contact Information</h3>
+
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="bg-theme-tertiary p-3 rounded-lg mr-4 border border-theme-color shadow-md">
+                                    <i class="fas fa-envelope icon-theme-color"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-theme-primary mb-1">Email</h4>
+                                    <a href="mailto:afsalmsc@gmail.com"
+                                        class="text-theme-tertiary hover:text-theme-primary transition-colors">
+                                        afsalmsc@gmail.com
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start">
+                                <div class="bg-theme-tertiary p-3 rounded-lg mr-4 border border-theme-color shadow-md">
+                                    <i class="fas fa-map-marker-alt icon-theme-color"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-theme-primary mb-1">Location</h4>
+                                    <p class="text-theme-tertiary">Kumbakonam, Tamil Nadu, India</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-8">
+                            <h4 class="font-medium text-theme-primary mb-4">Connect With Me</h4>
+                            <div class="flex space-x-4">
+                                <a href="https://github.com/afsalmsc" aria-label="GitHub Profile"
+                                    class="bg-theme-tertiary p-3 rounded-lg border border-theme-color hover:border-purple-500 transition-colors shadow-md">
+                                    <i class="fab fa-github text-theme-tertiary hover:text-theme-primary"></i>
+                                </a>
+                                <a href="https://linkedin.com/in/afsalmsc" aria-label="LinkedIn Profile"
+                                    class="bg-theme-tertiary p-3 rounded-lg border border-theme-color hover:border-purple-500 transition-colors shadow-md">
+                                    <i class="fa-brands fa-linkedin text-theme-tertiary hover:text-theme-primary"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="md:w-1/2 slide-up" style="animation-delay: 0.4s">
+                        <h3 class="text-2xl font-semibold mb-6 text-theme-primary">Send Me a Message</h3>
+
+                        <form id="contact-form" class="space-y-6 form-bg-theme p-6 rounded-xl shadow-lg border border-theme-color">
+                            <div id="form-success"
+                                class="hidden success-bg-theme border success-border-theme success-text-theme p-4 rounded-lg mb-6">
+                                Thank you for your message! I'll get back to you soon.
+                            </div>
+
+                            <div>
+                                <label for="name" class="block text-theme-secondary mb-2">Your Name</label>
+                                <input type="text" id="name" name="name" required
+                                    class="w-full input-bg-theme border border-theme-color rounded-lg px-4 py-3 focus:outline-none focus:border-purple-500 transition-colors text-theme-primary shadow-sm">
+                            </div>
+
+                            <div>
+                                <label for="email" class="block text-theme-secondary mb-2">Your Email</label>
+                                <input type="email" id="email" name="email" required
+                                    class="w-full input-bg-theme border border-theme-color rounded-lg px-4 py-3 focus:outline-none focus:border-purple-500 transition-colors text-theme-primary shadow-sm">
+                            </div>
+
+                            <div>
+                                <label for="message" class="block text-theme-secondary mb-2">Your Message</label>
+                                <textarea id="message" name="message" rows="5" required
+                                    class="w-full input-bg-theme border border-theme-color rounded-lg px-4 py-3 focus:outline-none focus:border-purple-500 transition-colors text-theme-primary shadow-sm"></textarea>
+                            </div>
+
+                            <button type="submit"
+                                class="gradient-bg text-white px-6 py-3 rounded-lg font-medium hover:shadow-lg hover:shadow-purple-500/30 transition-all duration-300 w-full transform hover:-translate-y-1">
+                                Send Message
+                            </button>
+                            <div id="form-loading" class="hidden flex justify-center items-center py-4">
+    <div class="animate-spin rounded-full h-8 w-8 border-b-2 border-purple-500"></div>
+    <span class="ml-3 text-theme-primary">Sending your message...</span>
+</div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-theme-tertiary border-t border-theme-color py-8">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <p class="text-theme-tertiary mb-4 md:mb-0">
+                    &copy; <span id="current-year"></span> Afsal Ahamed. All rights reserved.
+                </p>
+
+                <div class="flex space-x-6">
+                    <a href="#home" class="text-theme-tertiary hover:text-theme-primary transition-colors">
+                        Home
+                    </a>
+                    <a href="#about" class="text-theme-tertiary hover:text-theme-primary transition-colors">
+                        About
+                    </a>
+                    <a href="#projects" class="text-theme-tertiary hover:text-theme-primary transition-colors">
+                        Projects
+                    </a>
+                    <a href="#contact" class="text-theme-tertiary hover:text-theme-primary transition-colors">
+                        Contact
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script>
+        // Theme Toggle Logic
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+
+        // Function to set the theme
+        function setTheme(theme) {
+            if (theme === 'light') {
+                document.body.classList.add('light-mode');
+                themeIcon.classList.remove('fa-sun');
+                themeIcon.classList.add('fa-moon');
+                localStorage.setItem('theme', 'light');
+            } else {
+                document.body.classList.remove('light-mode');
+                themeIcon.classList.remove('fa-moon');
+                themeIcon.classList.add('fa-sun');
+                localStorage.setItem('theme', 'dark');
+            }
+        }
+
+        // Initialize theme on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme) {
+                setTheme(savedTheme);
+            } else {
+                // Default to dark mode if no preference is saved
+                setTheme('light');
+            }
+        });
+
+        // Toggle theme on button click
+        themeToggleBtn.addEventListener('click', () => {
+            if (document.body.classList.contains('light-mode')) {
+                setTheme('dark');
+            } else {
+                setTheme('light');
+            }
+        });
+
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking on a link
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Form submission
+const contactForm = document.getElementById('contact-form');
+const formSuccess = document.getElementById('form-success');
+const formLoading = document.getElementById('form-loading');
+
+contactForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    // Show loading state
+    formLoading.classList.remove('hidden');
+    contactForm.querySelector('button[type="submit"]').disabled = true;
+
+    const formData = new FormData(contactForm);
+    const data = Object.fromEntries(formData);
+
+    try {
+        // IMPORTANT: Replace "./mail.php" with your actual backend endpoint
+        const response = await fetch("./hello_world.php", {
+            method: "POST",
+            body: formData
+        });
+
+        const result = await response.json();
+
+        if (result.success) {
+            // Hide loading and show success
+            formLoading.classList.add('hidden');
+            formSuccess.classList.remove('hidden');
+            contactForm.reset();
+            
+            Swal.fire({
+                title: "Success!",
+                text: "Your message has been sent successfully. I'll get back to you soon!",
+                icon: "success",
+                confirmButtonText: "Great!",
+                confirmButtonColor: "#8B5CF6"
+            });
+        } else {
+            formLoading.classList.add('hidden');
+            contactForm.querySelector('button[type="submit"]').disabled = false;
+            
+            Swal.fire({
+                title: "ERROR!",
+                text: result.message || "There was an error while sending the mail. Please try again later.",
+                icon: "error",
+                confirmButtonText: "OK",
+                confirmButtonColor: "#EF4444",
+                footer: '<a href="mailto:afsalmsc@gmail.com" class="link-theme-color hover:link-theme-hover-color">Send Mail Directly</a>'
+            });
+        }
+    } catch (error) {
+        console.error("Error sending mail:", error);
+        formLoading.classList.add('hidden');
+        contactForm.querySelector('button[type="submit"]').disabled = false;
+        
+        Swal.fire({
+            title: "ERROR!",
+            text: "An unexpected error occurred. Please try an alternative method to contact me.",
+            icon: "error",
+            confirmButtonText: "OK",
+            confirmButtonColor: "#EF4444",
+            footer: '<a href="mailto:afsalmsc@gmail.com" class="link-theme-color hover:link-theme-hover-color">Send Mail Directly</a>'
+        });
+    }
+
+    // Hide success message after 5 seconds
+    setTimeout(() => {
+        formSuccess.classList.add('hidden');
+    }, 5000);
+});
+
+
+        // Set current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Observe all elements with animation classes
+        document.querySelectorAll('.slide-up, .fade-in, .scale-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80, // Adjust for fixed header height
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        // Add active class to current section in navigation
+const sections = document.querySelectorAll('section');
+const navLinks = document.querySelectorAll('header nav a, #mobile-menu a');
+
+window.addEventListener('scroll', () => {
+    let current = '';
+    
+    sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.clientHeight;
+        
+        if (pageYOffset >= (sectionTop - 100)) {
+            current = section.getAttribute('id');
+        }
+    });
+    
+    navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+            link.classList.add('active');
+        }
+    });
+});
+    </script>
+</body>
+
+</html>
